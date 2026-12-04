@@ -57,7 +57,7 @@ public class Parking {
 
         // 4. Indicar la planta con más plazas libres
         System.out.println("Planta con más plazas libres: Planta " + mejorPlanta + " (" + maxLibresPlanta + " libres)");
-System.out.println("prueba revert");
+
         sc.close();
     }
 }
