@@ -57,7 +57,23 @@ public class Parking {
 
         // 4. Indicar la planta con más plazas libres
         System.out.println("Planta con más plazas libres: Planta " + mejorPlanta + " (" + maxLibresPlanta + " libres)");
+int libres = 0;
+        int ocupadas = 0;
 
+        for (int planta = 0; planta < parking.length; planta++) {
+            for (int plaza = 0; plaza < parking[planta].length; plaza++) {
+                if (parking[planta][plaza] == 0) {
+                    libres++;
+                } else {
+                    ocupadas++;
+                }
+            }
+        }
+
+        System.out.println("\n--- Resumen del parking (3x5) ---");
+        System.out.println("Plazas libres:   " + libres);
+        System.out.println("Plazas ocupadas: " + ocupadas);
         sc.close();
+
     }
 }
