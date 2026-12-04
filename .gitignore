@@ -1,0 +1,9 @@
+*.class
+.idea/
+INTELIJ IDEA/
+*.iml
+.vscode/
+out/
+target/
+bin/
+*.pdf
